@@ -1,15 +1,16 @@
 // Add a post by adding an object. productIds refer to keys in products.js.
 export const posts = [
   {
-    slug: 'establishing-bedtime-routine',
-    title: 'Establishing a Bedtime Routine That Works',
+    slug: 'kenapa-anak-tak-ikut',
+    title: 'KENAPA ANAK TAK IKUT NASIHAT KITA?',
     date: '2027-01-01',
-    summary: 'How to create a calming bedtime routine for your child.',
-    image: '/images/bedtime-routine.svg',
+    summary: 'Apakah kita menyedari anak anda melihat segala kelakuan anda?.',
+    image: '/videos/reels-anak-amati-rev-2.mp4',
     body: [
-      'A consistent bedtime routine is one of the most powerful tools for helping your child sleep well. Start winding down 30–45 minutes before bed with calm, screen-free activities.',
-      'A warm bath, brushing teeth, and putting on pajamas signals to the body that sleep is near. Follow this with a quiet story and some gentle cuddling to build a sense of security.',
-      'Keep the same sequence every night — predictability reduces anxiety and helps children transition more easily into sleep. Be patient; it can take a few weeks for a new routine to stick.',
+      'Kita mahu anak menjadi baik, tetapi adakah kita sudah menunjukkan contoh yang baik?.',
+      'Kita mahu mereka menghormati orang lain, tetapi adakah kita sendiri menghormati orang di sekeliling?.',
+      'Ingatlah, setiap tindakan kita sedang diperhatikan oleh insan yang menjadikan kita sebagai contoh.',
+      'Jangan hanya menjadi seorang yang pandai memberi nasihat. Jadilah insan yang menunjukkan teladan.',
     ],
     productIds: ['white-noise-machine', 'night-light', 'sleep-book'],
   },

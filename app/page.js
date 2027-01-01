@@ -3,7 +3,7 @@ import Image from 'next/image';
 import { posts } from '@/data/posts';
 
 const CATEGORIES = {
-  'establishing-bedtime-routine': 'Sleep',
+  'kenapa-anak-tak-ikut': 'Teladan',
   'handling-toddler-tantrums': 'Behavior',
   'healthy-eating-kids': 'Nutrition',
 };
@@ -21,13 +21,25 @@ export default function Home() {
           <article key={post.slug} className="post-card">
             {post.image && (
               <div className="post-card-image">
-                <Image
-                  src={post.image}
-                  alt={post.title}
-                  width={400}
-                  height={250}
-                  className="card-img"
-                />
+                {post.image.endsWith('.mp4') ? (
+                  <video
+                    className="card-video"
+                    muted
+                    loop
+                    autoPlay
+                    preload="metadata"
+                    playsInline
+                    src={post.image}
+                  />
+                ) : (
+                  <Image
+                    src={post.image}
+                    alt={post.title}
+                    width={400}
+                    height={250}
+                    className="card-img"
+                  />
+                )}
               </div>
             )}
             <div className="post-card-body">

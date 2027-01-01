@@ -5,7 +5,7 @@ import { posts } from '@/data/posts';
 import AffiliateProducts from '@/components/AffiliateProducts';
 
 const CATEGORIES = {
-  'establishing-bedtime-routine': 'Sleep',
+  'kenapa-anak-tak-ikut': 'Teladan',
   'handling-toddler-tantrums': 'Behavior',
   'healthy-eating-kids': 'Nutrition',
 };
@@ -36,7 +36,22 @@ export default async function PostPage({ params }) {
           <span className="post-category">{CATEGORIES[post.slug] || 'Parenting'}</span>
           <time dateTime={post.date}>{post.date}</time>
         </div>
-        {post.image && (
+        {post.image && post.image.endsWith('.mp4') ? (
+          <div className="post-featured-video">
+            <video
+              controls
+              autoPlay
+              muted
+              loop
+              className="featured-video"
+              preload="auto"
+              playsInline
+              src={post.image}
+            >
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        ) : post.image ? (
           <div className="post-featured-image">
             <Image
               src={post.image}
@@ -47,7 +62,7 @@ export default async function PostPage({ params }) {
               priority
             />
           </div>
-        )}
+        ) : null}
         <h1>{post.title}</h1>
         <div className="post-body">
           {post.body.map((text, i) => (
