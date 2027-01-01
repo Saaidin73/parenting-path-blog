@@ -13,8 +13,8 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <h1>Practical tips for raising happy, healthy children</h1>
-        <p>Simple, research-backed advice for every stage of your parenting journey.</p>
+        <h1>Tip praktikal untuk membesarkan anak yang gembira dan sihat</h1>
+        <p>Nasihat ringkas berasaskan penyelidikan untuk setiap peringkat perjalanan keibubapaan anda.</p>
       </section>
       <section className="post-grid">
         {sorted.map((post) => (

@@ -1,7 +1,14 @@
 import Link from 'next/link';
 import './globals.css';
 
-export const metadata = { title: 'Parenting Path', description: 'Practical tips for raising happy, healthy children.' };
+export const metadata = {
+  title: 'Parenting Path',
+  description: 'Tip praktikal untuk membesarkan anak yang gembira dan sihat.',
+  icons: {
+    icon: '/icon.png',
+    shortcut: '/favicon.ico',
+  },
+};
 
 export default function RootLayout({ children }) {
   return (
@@ -22,7 +29,7 @@ export default function RootLayout({ children }) {
           <div className="footer-inner">
             <div className="footer-col">
               <h3>Parenting Path</h3>
-              <p>Practical tips for raising happy, healthy children — because every parent deserves support.</p>
+              <p>Tip praktikal untuk membesarkan anak yang gembira dan sihat — kerana setiap ibu bapa berhak mendapat sokongan.</p>
             </div>
             <div className="footer-col">
               <h3>Quick Links</h3>

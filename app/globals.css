@@ -344,6 +344,31 @@ header {
   color: var(--bg);
 }
 
+/* ===== About Page ===== */
+.about-page {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+.about-page h1 {
+  font-size: 2rem;
+  margin: 0 0 1.5rem;
+  letter-spacing: -0.02em;
+}
+.about-page p {
+  margin: 0 0 1.25rem;
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+.about-tagline {
+  font-style: italic;
+  color: var(--accent);
+  font-size: 1.15rem !important;
+  border-left: 3px solid var(--accent);
+  padding-left: 1rem;
+  margin-top: 1.5rem;
+}
+
 /* ===== Footer ===== */
 .site-footer {
   background: var(--panel);
