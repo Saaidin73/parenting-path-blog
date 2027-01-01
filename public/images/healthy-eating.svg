@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <rect width="400" height="250" fill="#dcebe7"/>
+  <circle cx="130" cy="140" r="30" fill="#ff6b6b" opacity="0.6"/>
+  <circle cx="200" cy="100" r="25" fill="#4caf50" opacity="0.6"/>
+  <circle cx="270" cy="140" r="28" fill="#ffd700" opacity="0.5"/>
+  <rect x="175" y="150" width="50" height="60" rx="5" fill="#0b6e62" opacity="0.7"/>
+  <text x="200" y="230" text-anchor="middle" fill="#17302d" font-family="Georgia,serif" font-size="14">Healthy Eating</text>
+</svg>

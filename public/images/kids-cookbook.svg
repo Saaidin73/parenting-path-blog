@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#dcebe7" rx="12"/>
+  <rect x="55" y="50" width="90" height="105" rx="4" fill="#ffd700" opacity="0.2"/>
+  <rect x="60" y="55" width="80" height="95" rx="2" fill="#ffd700" opacity="0.5"/>
+  <circle cx="80" cy="85" r="10" fill="#ff6b6b" opacity="0.5"/>
+  <circle cx="115" cy="85" r="10" fill="#4caf50" opacity="0.5"/>
+  <text x="100" y="180" text-anchor="middle" fill="#17302d" font-family="Georgia,serif" font-size="10">Kids Cookbook</text>
+</svg>

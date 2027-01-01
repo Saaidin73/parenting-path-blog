@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <rect width="400" height="250" fill="#dcebe7"/>
+  <circle cx="160" cy="100" r="35" fill="#ff6b6b" opacity="0.5"/>
+  <circle cx="160" cy="90" r="4" fill="#17302d"/>
+  <circle cx="178" cy="90" r="4" fill="#17302d"/>
+  <path d="M145 108 Q160 120 175 108" stroke="#17302d" stroke-width="2" fill="none"/>
+  <rect x="220" y="70" width="80" height="100" rx="10" fill="#ffd700" opacity="0.6"/>
+  <rect x="230" y="85" width="60" height="15" rx="4" fill="#ff6b6b" opacity="0.5"/>
+  <text x="200" y="230" text-anchor="middle" fill="#17302d" font-family="Georgia,serif" font-size="14">Toddler Tantrums</text>
+</svg>

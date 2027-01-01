@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#dcebe7" rx="12"/>
+  <circle cx="100" cy="95" r="40" fill="#0b6e62" opacity="0.2"/>
+  <circle cx="100" cy="95" r="30" fill="#0b6e62" opacity="0.4"/>
+  <circle cx="100" cy="95" r="8" fill="#dcebe7"/>
+  <text x="100" y="180" text-anchor="middle" fill="#17302d" font-family="Georgia,serif" font-size="10">Silicone Plates</text>
+</svg>

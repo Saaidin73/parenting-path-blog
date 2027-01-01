@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Parenting Path – practical tips for raising happy, healthy children{% endblock %}
+{% block content %}
+<h1>Practical tips for raising happy, healthy children</h1>
+{% for post in posts %}
+<article>
+    <h2><a href="/posts/{{ post.slug }}">{{ post.title }}</a></h2>
+    <time datetime="{{ post.date }}">{{ post.date }}</time>
+    <p>{{ post.summary }}</p>
+</article>
+{% endfor %}
+{% endblock %}

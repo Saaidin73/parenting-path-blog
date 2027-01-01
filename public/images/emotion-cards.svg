@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#dcebe7" rx="12"/>
+  <rect x="50" y="60" width="40" height="60" rx="4" fill="#ffd700" opacity="0.5"/>
+  <rect x="80" y="75" width="40" height="60" rx="4" fill="#0b6e62" opacity="0.4"/>
+  <rect x="110" y="55" width="40" height="60" rx="4" fill="#ff6b6b" opacity="0.4"/>
+  <circle cx="100" cy="85" r="5" fill="#17302d" opacity="0.3"/>
+  <text x="100" y="180" text-anchor="middle" fill="#17302d" font-family="Georgia,serif" font-size="10">Emotion Cards</text>
+</svg>

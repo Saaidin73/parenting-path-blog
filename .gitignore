@@ -1,0 +1,13 @@
+node_modules
+.next
+.venv
+__pycache__
+*.pyc
+*.err.txt
+*.out.txt
+install_err.txt
+install_js_err.txt
+install_js_out.txt
+install_out.txt
+npm_err.txt
+npm_out.txt
